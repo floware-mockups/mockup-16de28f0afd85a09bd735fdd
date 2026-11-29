@@ -1,0 +1,231 @@
+{
+  "title": "Gestione manutenzione del verde pubblico",
+  "description": "Bacheca per coordinare le richieste di manutenzione, assegnare priorità e seguire gli interventi nei quartieri.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste di manutenzione",
+      "description": "Richieste raggruppate per stato, con priorità e quartiere in evidenza.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "18"
+        },
+        {
+          "label": "Da assegnare",
+          "value": "6"
+        },
+        {
+          "label": "Interventi in corso",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Codice richiesta",
+        "Area verde",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-2401",
+          "Giardino delle Nubi",
+          "Vela Alta",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "VG-2402",
+          "Parco dei Lumo",
+          "Pietra Chiara",
+          "Media",
+          "In verifica"
+        ],
+        [
+          "VG-2403",
+          "Viale dei Salici",
+          "Vela Alta",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "VG-2404",
+          "Giardino delle Vele",
+          "Fontequieta",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "VG-2405",
+          "Prato delle Lanterne",
+          "Pietra Chiara",
+          "Media",
+          "In verifica"
+        ],
+        [
+          "VG-2406",
+          "Parco dei Nubi",
+          "Fontequieta",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice richiesta",
+        "Area verde",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "assegnazioni",
+      "title": "Assegnazioni",
+      "description": "Interventi affidati alle squadre inventate e relative scadenze operative.",
+      "metrics": [
+        {
+          "label": "Squadre attive",
+          "value": "4"
+        },
+        {
+          "label": "Scadenze vicine",
+          "value": "3"
+        },
+        {
+          "label": "Interventi completati",
+          "value": "9"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Area verde",
+        "Quartiere",
+        "Squadra",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IN-5301",
+          "Giardino delle Nubi",
+          "Vela Alta",
+          "Lumo Verde",
+          "In lavorazione"
+        ],
+        [
+          "IN-5302",
+          "Parco dei Lumo",
+          "Pietra Chiara",
+          "Vela Botanica",
+          "In lavorazione"
+        ],
+        [
+          "IN-5303",
+          "Viale dei Salici",
+          "Fontequieta",
+          "Nubi Territorio",
+          "In verifica"
+        ],
+        [
+          "IN-5304",
+          "Giardino delle Vele",
+          "Vela Alta",
+          "Lumo Verde",
+          "In lavorazione"
+        ],
+        [
+          "IN-5305",
+          "Prato delle Lanterne",
+          "Pietra Chiara",
+          "Nubi Territorio",
+          "Completata"
+        ],
+        [
+          "IN-5306",
+          "Parco dei Nubi",
+          "Fontequieta",
+          "Vela Botanica",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Area verde",
+        "Quartiere",
+        "Squadra",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aree-verdi",
+      "title": "Aree verdi",
+      "description": "Elenco delle aree coinvolte, con tipologia e priorità di cura programmata.",
+      "metrics": [
+        {
+          "label": "Aree monitorate",
+          "value": "12"
+        },
+        {
+          "label": "Con priorità alta",
+          "value": "3"
+        },
+        {
+          "label": "Controlli da pianificare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Tipologia",
+        "Priorità cura"
+      ],
+      "rows": [
+        [
+          "Giardino delle Nubi",
+          "Vela Alta",
+          "Giardino di quartiere",
+          "Alta"
+        ],
+        [
+          "Parco dei Lumo",
+          "Pietra Chiara",
+          "Parco pubblico",
+          "Media"
+        ],
+        [
+          "Viale dei Salici",
+          "Fontequieta",
+          "Alberatura stradale",
+          "Media"
+        ],
+        [
+          "Giardino delle Vele",
+          "Vela Alta",
+          "Giardino di quartiere",
+          "Alta"
+        ],
+        [
+          "Prato delle Lanterne",
+          "Pietra Chiara",
+          "Prato pubblico",
+          "Bassa"
+        ],
+        [
+          "Parco dei Nubi",
+          "Fontequieta",
+          "Parco pubblico",
+          "Alta"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Tipologia",
+        "Priorità cura"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
